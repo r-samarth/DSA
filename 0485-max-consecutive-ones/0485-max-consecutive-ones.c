@@ -1,19 +1,19 @@
 int findMaxConsecutiveOnes(int* nums, int numsSize) {
-    int c=0;
+    int count=0;
     int max=0;
-
     for(int i=0;i<numsSize;i++){
         if(nums[i]==1){
-            c++;
-            if(c>max){
-                max=c;
+            count++;
+            if(count>=max){
+            max=count;
             }
+
         }
         else {
-          
-            c=0;
+            count=0;
         }
-         
-    }
-   return max;
+
+        }
+    
+    return max;
 }
