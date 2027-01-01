@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/r-samarth/DSA/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/r-samarth/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/r-samarth/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/r-samarth/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -41,10 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/r-samarth/DSA/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/r-samarth/DSA/tree/master/0203-remove-linked-list-elements) |
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/r-samarth/DSA/tree/master/0002-add-two-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/r-samarth/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Sliding Window
 |  |
